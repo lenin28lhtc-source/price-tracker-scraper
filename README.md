@@ -19,5 +19,4 @@ Script automatizado de monitoreo de precios en tiendas web construido en Python.
 1. Clonar el repositorio:
    ```bash
    git clone https://github.com/lenin28lhtc-source/price-tracker-scraper.git
-   https://github.com/lenin28lhtc-source/price-tracker-scraper.git
    cd price-tracker-scraper
